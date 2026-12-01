@@ -1,7 +1,7 @@
 {
-    "minVersionCode":  9,
-    "latestVersionCode":  9,
-    "latestVersionName":  "1.0.8",
-    "apkUrl":  "https://github.com/314-thon/app-cuidala-beta-testers/releases/download/v9/app-release.apk",
-    "changelog":  "Precios SEPA con ClubDía, cierre por pasos con fidelidad separada, frutas y verduras por peso, notificaciones semanales consolidadas y lectura de tickets por foto/PDF."
+    "minVersionCode":  10,
+    "latestVersionCode":  10,
+    "latestVersionName":  "1.0.9",
+    "apkUrl":  "https://github.com/314-thon/app-cuidala-beta-testers/releases/download/v10/app-release.apk",
+    "changelog":  "Corrección en lectura de tickets largos (prioridad QR AFIP/ARCA, reconstrucción por filas, staging temporal antes de confirmar y protección contra sobrescritura)."
 }
