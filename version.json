@@ -1,7 +1,7 @@
 {
-    "minVersionCode":  10,
-    "latestVersionCode":  10,
-    "latestVersionName":  "1.0.9",
-    "apkUrl":  "https://github.com/314-thon/app-cuidala-beta-testers/releases/download/v10/app-release.apk",
-    "changelog":  "Corrección en lectura de tickets largos (prioridad QR AFIP/ARCA, reconstrucción por filas, staging temporal antes de confirmar y protección contra sobrescritura)."
+    "minVersionCode":  11,
+    "latestVersionCode":  11,
+    "latestVersionName":  "1.0.10",
+    "apkUrl":  "https://github.com/314-thon/app-cuidala-beta-testers/releases/download/v11/app-release.apk",
+    "changelog":  "Corrección en lectura de tickets de Carrefour (INC SA): normalización del total QR AFIP en centavos, lectura completa de ítems unitarios, pesables, impuestos internos, categorías y ahorros, y mejora de resolución al importar tickets en PDF."
 }
