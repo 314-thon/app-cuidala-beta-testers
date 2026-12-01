@@ -1,7 +1,7 @@
 {
-    "minVersionCode":  8,
-    "latestVersionCode":  8,
-    "latestVersionName":  "1.0.7",
-    "apkUrl":  "https://github.com/314-thon/app-cuidala-beta-testers/releases/download/v8/app-release.apk",
-    "changelog":  "Pantalla Compra rediseñada: total sin $0 falsos, precios \u0027último visto\u0027 y carga manual compartida con la familia, montos sin truncar y categorías colapsables."
+    "minVersionCode":  9,
+    "latestVersionCode":  9,
+    "latestVersionName":  "1.0.8",
+    "apkUrl":  "https://github.com/314-thon/app-cuidala-beta-testers/releases/download/v9/app-release.apk",
+    "changelog":  "Precios SEPA con ClubDía, cierre por pasos con fidelidad separada, frutas y verduras por peso, notificaciones semanales consolidadas y lectura de tickets por foto/PDF."
 }
