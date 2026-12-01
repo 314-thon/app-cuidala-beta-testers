@@ -1,7 +1,7 @@
 {
-    "minVersionCode":  11,
-    "latestVersionCode":  11,
-    "latestVersionName":  "1.0.10",
-    "apkUrl":  "https://github.com/314-thon/app-cuidala-beta-testers/releases/download/v11/app-release.apk",
-    "changelog":  "Corrección en lectura de tickets de Carrefour (INC SA): normalización del total QR AFIP en centavos, lectura completa de ítems unitarios, pesables, impuestos internos, categorías y ahorros, y mejora de resolución al importar tickets en PDF."
+    "minVersionCode":  12,
+    "latestVersionCode":  12,
+    "latestVersionName":  "1.0.11",
+    "apkUrl":  "https://github.com/314-thon/app-cuidala-beta-testers/releases/download/v12/app-release.apk",
+    "changelog":  "Correccion en lectura de tickets de Carrefour con impuestos internos (ej. gaseosas) frente a ruido de OCR, bloqueo de descuentos/EAN huerfanos entre productos y alerta ante diferencias entre suma de items y total del ticket."
 }
