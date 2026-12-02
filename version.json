@@ -1,7 +1,7 @@
 {
-    "minVersionCode":  12,
-    "latestVersionCode":  12,
-    "latestVersionName":  "1.0.11",
-    "apkUrl":  "https://github.com/314-thon/app-cuidala-beta-testers/releases/download/v12/app-release.apk",
-    "changelog":  "Correccion en lectura de tickets de Carrefour con impuestos internos (ej. gaseosas) frente a ruido de OCR, bloqueo de descuentos/EAN huerfanos entre productos y alerta ante diferencias entre suma de items y total del ticket."
+    "minVersionCode":  13,
+    "latestVersionCode":  13,
+    "latestVersionName":  "1.0.12",
+    "apkUrl":  "https://github.com/314-thon/app-cuidala-beta-testers/releases/download/v13/app-release.apk",
+    "changelog":  "Onboarding de clubes dividido en 2 pasos (supermercados y beneficios Clarín 365 / Club La Nación / ANSES), botones más claros (Siguiente y Confirmar) y limpieza temporal de referencias a PedidosYa Market y Rappi Turbo."
 }
