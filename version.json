@@ -1,7 +1,7 @@
 {
     "minVersionCode":  14,
-    "latestVersionCode":  15,
-    "latestVersionName":  "1.0.14",
-    "apkUrl":  "https://github.com/314-thon/app-cuidala-beta-testers/releases/download/v15/app-release.apk",
-    "changelog":  "- Nuevo diseño de Mi lista con barras comparativas (Hoy, Mejor día y Dividir), logos de supermercados, días sugeridos y topes de reintegro.\n- Dictado por voz y alta rápida sin marca (ítems genéricos con precio estimado, resolución habitual y cierre por escaneo en góndola) + atajo Dictar lista.\n- Corrección de Sin precio informado en Mi lista: reasigna al comercio cercano más económico con precio real y actualiza precios multimarca en segundo plano.\n- Sugerencias locales de reposición (¿Te está faltando?) y opción de Gemini propio (BYOK cifrado en Ajustes) para pedidos compuestos y fallback OCR de tickets."
+    "latestVersionCode":  16,
+    "latestVersionName":  "1.0.15",
+    "apkUrl":  "https://github.com/314-thon/app-cuidala-beta-testers/releases/download/v16/app-release.apk",
+    "changelog":  "Fix scroll vertical en sheets y lista de sucursales; stepper para quitar productos y comparador $/L en búsqueda y voz; Etapas 5C (tickets por mail), 5D (Cuidala Plus trial 60 días + oferta anual 58% OFF) y 5B servidor (mago-plus-proxy)."
 }
