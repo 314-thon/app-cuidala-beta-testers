@@ -1,7 +1,7 @@
 {
     "minVersionCode":  14,
-    "latestVersionCode":  14,
-    "latestVersionName":  "1.0.13",
-    "apkUrl":  "https://github.com/314-thon/app-cuidala-beta-testers/releases/download/v14/app-release.apk",
-    "changelog":  "• Rediseño completo de Inicio con grilla de Destacados, buscador y pull-to-refresh.\n• Nuevo menú de Domicilio con GPS y Wi-Fi de casa o trabajo.\n• Nombres de sucursales claros en dos líneas (cadena/formato y dirección) en Inicio, Compra y Gastos.\n• Nueva animación de inicio «Comprá con cabeza» con reveal horizontal."
+    "latestVersionCode":  15,
+    "latestVersionName":  "1.0.14",
+    "apkUrl":  "https://github.com/314-thon/app-cuidala-beta-testers/releases/download/v15/app-release.apk",
+    "changelog":  "- Nuevo diseño de Mi lista con barras comparativas (Hoy, Mejor día y Dividir), logos de supermercados, días sugeridos y topes de reintegro.\n- Dictado por voz y alta rápida sin marca (ítems genéricos con precio estimado, resolución habitual y cierre por escaneo en góndola) + atajo Dictar lista.\n- Corrección de Sin precio informado en Mi lista: reasigna al comercio cercano más económico con precio real y actualiza precios multimarca en segundo plano.\n- Sugerencias locales de reposición (¿Te está faltando?) y opción de Gemini propio (BYOK cifrado en Ajustes) para pedidos compuestos y fallback OCR de tickets."
 }
