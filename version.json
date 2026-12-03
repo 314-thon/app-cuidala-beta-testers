@@ -1,7 +1,7 @@
 {
-    "minVersionCode":  14,
-    "latestVersionCode":  16,
-    "latestVersionName":  "1.0.15",
-    "apkUrl":  "https://github.com/314-thon/app-cuidala-beta-testers/releases/download/v16/app-release.apk",
-    "changelog":  "Fix scroll vertical en sheets y lista de sucursales; stepper para quitar productos y comparador $/L en búsqueda y voz; Etapas 5C (tickets por mail), 5D (Cuidala Plus trial 60 días + oferta anual 58% OFF) y 5B servidor (mago-plus-proxy)."
+    "apkUrl":  "https://github.com/314-thon/app-cuidala-beta-testers/releases/download/v17/app-release.apk",
+    "latestVersionCode":  17,
+    "changelog":  "Rediseño Mi lista (header, comparador animado sin swipe, botón Ir a comprar en cada parada, pop-up por voz con vuelo al badge), optimizador multi-súper post-promo y promos bancarias completas (Mercado Pago viernes 25% sin tope en Coto y más).",
+    "latestVersionName":  "1.0.16",
+    "minVersionCode":  17
 }
