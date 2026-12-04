@@ -1,7 +1,7 @@
 {
-    "apkUrl":  "https://github.com/314-thon/app-cuidala-beta-testers/releases/download/v17/app-release.apk",
-    "latestVersionCode":  17,
-    "changelog":  "Rediseño Mi lista (header, comparador animado sin swipe, botón Ir a comprar en cada parada, pop-up por voz con vuelo al badge), optimizador multi-súper post-promo y promos bancarias completas (Mercado Pago viernes 25% sin tope en Coto y más).",
-    "latestVersionName":  "1.0.16",
-    "minVersionCode":  17
+  "minVersionCode": 18,
+  "latestVersionCode": 18,
+  "latestVersionName": "1.0.17",
+  "apkUrl": "https://github.com/314-thon/app-cuidala-beta-testers/releases/download/v18/app-release.apk",
+  "changelog": "Fix fondo oscuro en dictado por voz + selector de opciones con recomendado destacado, fix de cambios pendientes al eliminar/deshacer y sync de tickets, nueva UX/UI de Detalle del ticket, resolución de fotos faltantes (ej. Levité Manzana 500ml) y Mi lista v2 con info de descuentos y scroll suave."
 }
