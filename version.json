@@ -1,7 +1,7 @@
 {
-  "minVersionCode": 18,
-  "latestVersionCode": 18,
-  "latestVersionName": "1.0.17",
-  "apkUrl": "https://github.com/314-thon/app-cuidala-beta-testers/releases/download/v18/app-release.apk",
-  "changelog": "Fix fondo oscuro en dictado por voz + selector de opciones con recomendado destacado, fix de cambios pendientes al eliminar/deshacer y sync de tickets, nueva UX/UI de Detalle del ticket, resolución de fotos faltantes (ej. Levité Manzana 500ml) y Mi lista v2 con info de descuentos y scroll suave."
+    "minVersionCode":  19,
+    "latestVersionCode":  19,
+    "latestVersionName":  "1.0.18",
+    "apkUrl":  "https://github.com/314-thon/app-cuidala-beta-testers/releases/download/v19/app-release.apk",
+    "changelog":  "Promociones bancarias auditadas y cruzadas multi-fuente (Coto, Dia, Cuenta DNI, Personal Pay, MODO, Buepp), nueva pestana Promos con filtros por comercio/medio/dia y enlaces oficiales, iconos 1:1 en toda la app, y animacion secuencial + scroll suave en Mi lista."
 }
