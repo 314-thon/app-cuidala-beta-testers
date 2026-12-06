@@ -1,7 +1,7 @@
 {
-    "minVersionCode":  19,
-    "latestVersionCode":  19,
-    "latestVersionName":  "1.0.18",
-    "apkUrl":  "https://github.com/314-thon/app-cuidala-beta-testers/releases/download/v19/app-release.apk",
-    "changelog":  "Promociones bancarias auditadas y cruzadas multi-fuente (Coto, Dia, Cuenta DNI, Personal Pay, MODO, Buepp), nueva pestana Promos con filtros por comercio/medio/dia y enlaces oficiales, iconos 1:1 en toda la app, y animacion secuencial + scroll suave en Mi lista."
+    "minVersionCode":  20,
+    "latestVersionCode":  20,
+    "latestVersionName":  "1.0.19",
+    "apkUrl":  "https://github.com/314-thon/app-cuidala-beta-testers/releases/download/v20/app-release.apk",
+    "changelog":  "Nueva animacion sincronizada de barras y cierre con haptic en Mi lista, promociones bancarias auditadas y cruzadas multi-fuente, pestana Promos con filtros y enlaces oficiales, e iconos 1:1 en toda la app."
 }
